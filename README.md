@@ -1,0 +1,1 @@
+# Praktikum10_pengolahan_citra
